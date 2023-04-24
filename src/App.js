@@ -3,6 +3,9 @@ import ReactDOM from 'react-dom/client';
 
 import Header from './components/Header';
 import Body from './components/Body';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 /* Components of Our Food-Order App
  * Header
